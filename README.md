@@ -2,6 +2,8 @@
      <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=1F84E2&text=&section=header"/>
 </p>
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=trustonyekwere&theme=0)](https://git-wrapped.com/profiles/trustonyekwere)
+
 <h1>
     <img src="https://readme-typing-svg.herokuapp.com?font=Righteous&size=50&pause=500&width=1000&height=110&lines=Hi+There+%F0%9F%91%8B;I'm+Trust+Onyekwere" />
 </h1>
